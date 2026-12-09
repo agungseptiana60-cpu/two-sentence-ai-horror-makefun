@@ -1,6 +1,8 @@
 # Two-Sentence AI Horror
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![make.fun · u-jefflie-two-sentence-ai-horror-6a5a2df9](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/agungseptiana60-cpu/two-sentence-ai-horror-makefun/rank.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/agungseptiana60-cpu/two-sentence-ai-horror-makefun/reward.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/main.ts-TypeScript-blue)](main.ts)
 
